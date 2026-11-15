@@ -30,3 +30,11 @@ health-response.txt
 # Coverage artifacts
 coverage.out
 *_coverage.out
+
+# Console 运行数据与私有评测集
+console/run/
+console/backups/
+console/eval/golden.jsonl
+console/eval/split.json
+__pycache__/
+*.pyc

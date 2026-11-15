@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const src = fs.readFileSync(new URL('../web/uni3d.js', import.meta.url), 'utf8');
+assert.match(src, /function notifyIngest\(ids\)/);
+assert.match(src, /name = 'memory-ingestion-flight'/);
+assert.match(src, /name = 'memory-ingestion-arrival'/);
+assert.match(src, /userData\.memoryId/);
+assert.match(src, /ingestQueue\.length > 24/);
+assert.match(src, /return \{ setData, notifyIngest, render/);
+assert.match(src, /m\.uB\.value\.copy\(B\)/);
+assert.match(src, /route\.curve\.v0\.copy\(route\.source\)/);
+assert.match(src, /route\.curve\.v2\.copy\(route\.target\)/);
+console.log('verify_uni_ingestion: PASS');

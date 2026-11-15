@@ -1,0 +1,2 @@
+{"qid": "p01", "type": "paraphrase", "query": "示例问题：主角被人设局时怎么主动化解", "relevant": ["<知识卡id>"], "scope": "card:<身份卡id>", "note": "示例，仅演示格式；真实评测集含私有记忆，不随仓库发布"}
+{"qid": "n01", "type": "negative", "query": "示例负例：库里根本没有的问题", "relevant": [], "scope": "card:<身份卡id>", "note": "负例：期望不召回任何卡片，用来量噪声率"}
